@@ -1,0 +1,41 @@
+name: my_expense
+description: "My Expense - offline income and expense tracker (Gujarati + English)."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Offline SQLite database
+  sqflite: ^2.4.2
+  path: ^1.9.0
+
+  # State management and small saved settings
+  provider: ^6.1.5
+  shared_preferences: ^2.5.4
+
+  # Date and rupee formatting (version is chosen by flutter_localizations)
+  intl: any
+
+  # Charts
+  fl_chart: ^1.1.1
+
+  # Save / pick files for CSV export, backup and restore
+  file_picker: ^10.3.10
+
+  # Hash for PIN
+  crypto: ^3.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
